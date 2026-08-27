@@ -1,0 +1,43 @@
+﻿.about-page { padding: 0 0 60px; }
+
+.about-hero {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  color: #fff;
+  padding: 80px 48px;
+  text-align: center;
+}
+.about-hero h1 { font-size: 48px; font-weight: 700; color: #fff; margin: 0 0 16px; }
+.about-hero h1 span { color: #a78bfa; }
+.about-hero p { color: #cbd5e1; font-size: 18px; max-width: 560px; margin: 0 auto; }
+
+.about-story { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 60px 48px; align-items: center; }
+.story-text h2 { font-size: 28px; font-weight: 700; color: #1e1b4b; margin-bottom: 16px; }
+.story-text p { color: #6b7280; line-height: 1.7; margin-bottom: 12px; }
+.story-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.stat-card { background: #f8f7ff; border: 1px solid #ede9fe; border-radius: 16px; padding: 28px 20px; text-align: center; }
+.stat-card h3 { font-size: 36px; font-weight: 800; color: #7c3aed; margin: 0 0 4px; }
+.stat-card p { color: #6b7280; font-size: 14px; font-weight: 600; margin: 0; }
+
+.about-values { padding: 0 48px 60px; }
+.about-values h2, .about-team h2 { font-size: 28px; font-weight: 700; color: #1e1b4b; margin-bottom: 28px; text-align: center; }
+.values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.value-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 28px 20px; text-align: center; }
+.value-card span { font-size: 36px; display: block; margin-bottom: 12px; }
+.value-card h4 { font-size: 16px; font-weight: 700; color: #1e1b4b; margin: 0 0 8px; }
+.value-card p { font-size: 14px; color: #6b7280; margin: 0; }
+
+.about-team { padding: 0 48px; }
+.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.team-card { background: #f8f7ff; border: 1px solid #ede9fe; border-radius: 16px; padding: 36px 20px; text-align: center; }
+.team-avatar { font-size: 52px; margin-bottom: 12px; }
+.team-card h4 { font-size: 17px; font-weight: 700; color: #1e1b4b; margin: 0 0 6px; }
+.team-card p { font-size: 14px; color: #7c3aed; font-weight: 600; margin: 0; }
+
+@media (max-width: 900px) {
+  .about-hero { padding: 50px 24px; }
+  .about-hero h1 { font-size: 32px; }
+  .about-story { grid-template-columns: 1fr; padding: 40px 24px; }
+  .about-values, .about-team { padding: 0 24px 40px; }
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-grid { grid-template-columns: 1fr 1fr; }
+}

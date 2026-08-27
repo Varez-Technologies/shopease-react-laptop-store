@@ -1,0 +1,32 @@
+﻿.notfound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px;
+  text-align: center;
+}
+.notfound-code {
+  font-size: 120px;
+  font-weight: 800;
+  color: #ede9fe;
+  line-height: 1;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.notfound h2 { font-size: 28px; font-weight: 700; color: #1e1b4b; margin-bottom: 12px; }
+.notfound p { color: #6b7280; font-size: 16px; margin-bottom: 32px; }
+.btn-home {
+  display: inline-block;
+  background: #7c3aed;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+.btn-home:hover { background: #5b21b6; }

@@ -1,0 +1,25 @@
+﻿* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  background: #fafafa;
+  color: #374151;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 40px rgba(0,0,0,0.06);
+}
+
+h1, h2, h3, h4 {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: inherit; }

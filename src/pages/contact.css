@@ -1,0 +1,51 @@
+﻿.contact-page { padding: 0 0 60px; }
+.contact-hero { background: linear-gradient(135deg, #1a1a2e, #0f3460); padding: 70px 48px; text-align: center; color: #fff; }
+.contact-hero h1 { font-size: 44px; font-weight: 700; color: #fff; margin: 0 0 12px; }
+.contact-hero h1 span { color: #a78bfa; }
+.contact-hero p { color: #cbd5e1; font-size: 17px; }
+
+.contact-body { display: grid; grid-template-columns: 1fr 1.5fr; gap: 40px; padding: 50px 48px; align-items: start; }
+
+.contact-info h2 { font-size: 22px; font-weight: 700; color: #1e1b4b; margin-bottom: 20px; }
+.info-card { display: flex; gap: 16px; align-items: flex-start; background: #f8f7ff; border: 1px solid #ede9fe; border-radius: 12px; padding: 18px; margin-bottom: 14px; }
+.info-card span { font-size: 24px; flex-shrink: 0; }
+.info-card h4 { font-size: 14px; font-weight: 700; color: #1e1b4b; margin: 0 0 4px; }
+.info-card p { font-size: 14px; color: #6b7280; margin: 0; }
+.social-links { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.social-btn { padding: 8px 18px; border: 2px solid #e5e7eb; border-radius: 8px; text-decoration: none; color: #374151; font-size: 13px; font-weight: 600; transition: all 0.2s; }
+.social-btn:hover { border-color: #a78bfa; color: #7c3aed; }
+
+.contact-form { background: #fff; border: 1px solid #e5e7eb; border-radius: 20px; padding: 36px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+.contact-form h2 { font-size: 22px; font-weight: 700; color: #1e1b4b; margin-bottom: 24px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+.field label { font-size: 14px; font-weight: 600; color: #374151; }
+.field input, .field textarea {
+  padding: 12px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+  transition: border 0.2s;
+  resize: vertical;
+}
+.field input:focus, .field textarea:focus { border-color: #a78bfa; }
+.field input.error, .field textarea.error { border-color: #ef4444; }
+.err-msg { color: #ef4444; font-size: 12px; }
+.btn-submit { width: 100%; padding: 14px; background: #7c3aed; color: #fff; border: none; border-radius: 10px; font-size: 16px; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+.btn-submit:hover { background: #5b21b6; }
+
+.success-box { background: #fff; border: 1px solid #e5e7eb; border-radius: 20px; padding: 60px 36px; text-align: center; }
+.success-box span { font-size: 56px; display: block; margin-bottom: 16px; }
+.success-box h3 { font-size: 24px; font-weight: 700; color: #1e1b4b; margin-bottom: 8px; }
+.success-box p { color: #6b7280; margin-bottom: 24px; }
+.btn-reset { background: #7c3aed; color: #fff; border: none; padding: 12px 28px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; }
+
+@media (max-width: 900px) {
+  .contact-body { grid-template-columns: 1fr; padding: 32px 24px; }
+  .contact-hero { padding: 50px 24px; }
+  .contact-hero h1 { font-size: 32px; }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form { padding: 24px; }
+}
